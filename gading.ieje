@@ -1,8 +1,1 @@
-{
-  "format": "planetbintang-kata-ieje/1",
-  "kata": "gading",
-  "huruf_pertama": "g",
-  "huruf_kedua": "a",
-  "bahasa": "Indonesia",
-  "status_definisi": "menunggu-verifikasi-kamus"
-}
+{"kata":"gading","bahasa":"id","sumber":"KBBI v6.1.0 wordlist"}
